@@ -14,3 +14,5 @@ These change semi-regularly and are best suited for the grid banner variant, but
 ![](https://github.com/Twiggy547/Magpie-GBV-Extended/blob/master/Screenshots/settings6.png)
 
 ![](https://github.com/Twiggy547/Magpie-GBV-Extended/blob/master/Screenshots/settings7.png)
+
+![](https://github.com/Twiggy547/Magpie-GBV-Extended/blob/master/Screenshots/settings8.png)
