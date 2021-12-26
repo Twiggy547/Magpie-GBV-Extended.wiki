@@ -12,3 +12,5 @@
 # GameActivity
 ### (Theme seems to break the Sidebar version)
 ![](https://github.com/Twiggy547/Magpie-GBV-Extended/blob/master/Screenshots/addon-settings6.png)
+# LibraryManagement 
+![](https://github.com/Twiggy547/Magpie-GBV-Extended/blob/master/Screenshots/addon-settings7.png)
