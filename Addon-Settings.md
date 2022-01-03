@@ -14,3 +14,7 @@
 ![](https://github.com/Twiggy547/Magpie-GBV-Extended/blob/master/Screenshots/addon-settings6.png)
 # LibraryManagement 
 ![](https://github.com/Twiggy547/Magpie-GBV-Extended/blob/master/Screenshots/addon-settings7.png)
+# ReviewViewer 
+![](https://github.com/Twiggy547/Magpie-GBV-Extended/blob/master/Screenshots/addon-settings8.png)
+# NewsViewer
+![](https://github.com/Twiggy547/Magpie-GBV-Extended/blob/master/Screenshots/addon-settings9.png)
