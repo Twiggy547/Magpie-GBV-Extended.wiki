@@ -5,22 +5,8 @@ My aim is to support a range of potential configurations of Playnite since it's 
 
 **These are all subject to adjustment or removal without notice and may allow you to break your installation of this theme.**
 
-## Logo Placement, Background Mode, Details Pane Width, and Accent Color
+## Background Mode, Details Pane Width, and Accent Color
 ![Tweaked Configuration with Annotations](https://raw.githubusercontent.com/Tally/Magpie-Playnite-Theme/master/assets/tweaked-annotated.png)
-
-### Logo Placement
-I'm generally pleased with how logos behave in my theme, but some hero/background and logo combinations don't work as well. Steam uses individual game configuration files to support individual precise positioning of the logo. I will not attempt to do this. If you care to, use an image editor or implement it in a/my theme yourself. However, basic support for three positions of the logo exists in Magpie - left, middle, and right. None of these will place the logo outside the horizontal bounds of the middle details panel, but, in my testing, most can be placed to fit acceptably with whatever hero/background you have for the game.
-
-#### Center-Aligned
-Assuming that you have already acquired a logo image, _it will default to being center-aligned when named logo.png_, which is what DarkLinkPower's extension downloads it as.
-
-#### Left-Aligned
-Simply rename logo.png to logo-l.png and it will be left aligned.
-
-#### Right-Aligned
-Likewise, rename logo.png to logo-r.png and it will be right aligned.
-
-**_This is implemented by attempting to load and place all three logo files, so it could load and display multiple logos in different alignments if they exist (maybe you want that)._**
 
 ### "Background Mode" (BGModeOn)
 ![Background Mode Screenshot](https://github.com/Tally/Magpie-Playnite-Theme/blob/master/assets/details2.png)
